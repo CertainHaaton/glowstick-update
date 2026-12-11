@@ -1,0 +1,372 @@
+{
+ "langs": [
+  {
+   "code": "tw",
+   "label": "繁體中文",
+   "html": "zh-Hant-TW"
+  },
+  {
+   "code": "cn",
+   "label": "简体中文",
+   "html": "zh-Hans-CN"
+  },
+  {
+   "code": "en",
+   "label": "English",
+   "html": "en"
+  },
+  {
+   "code": "ja",
+   "label": "日本語",
+   "html": "ja"
+  },
+  {
+   "code": "ko",
+   "label": "한국어",
+   "html": "ko"
+  },
+  {
+   "code": "ru",
+   "label": "Русский",
+   "html": "ru"
+  }
+ ],
+ "t": {
+  "title": {
+   "tw": "閃光雞雞海賊團 | 更新週報",
+   "cn": "闪光鸡鸡海贼团 | 更新周报",
+   "en": "Glowstick Pirates | Weekly Update",
+   "ja": "ピカチン海賊団 | アップデート週報",
+   "ko": "Glowstick Pirates | 주간 업데이트",
+   "ru": "Glowstick Pirates | Еженедельное обновление"
+  },
+  "fname": {
+   "tw": "閃光雞海賊團",
+   "cn": "闪光鸡海贼团",
+   "en": "GlowstickPirates",
+   "ja": "ピカチン海賊団",
+   "ko": "GlowstickPirates",
+   "ru": "GlowstickPirates"
+  },
+  "hero_alt": {
+   "tw": "閃光雞海賊團 主視覺",
+   "cn": "闪光鸡海贼团 主视觉",
+   "en": "Glowstick Pirates key art",
+   "ja": "ピカチン海賊団 キービジュアル",
+   "ko": "Glowstick Pirates 키 비주얼",
+   "ru": "Glowstick Pirates — ключевой арт"
+  },
+  "h1": {
+   "tw": "開發週報<i>・</i>2026.12.11",
+   "cn": "开发周报<i>・</i>2026.12.11",
+   "en": "Dev Update<i>・</i>2026.12.11",
+   "ja": "開発レポート<i>・</i>2026.12.11",
+   "ko": "개발 주간 보고<i>・</i>2026.12.11",
+   "ru": "Новости разработки<i>・</i>2026.12.11"
+  },
+  "team": {
+   "tw": "閃光雞海賊團 開發團隊",
+   "cn": "闪光鸡海贼团 开发团队",
+   "en": "Glowstick Pirates Dev Team",
+   "ja": "ピカチン海賊団 開発チーム",
+   "ko": "Glowstick Pirates 개발팀",
+   "ru": "Команда Glowstick Pirates"
+  },
+  "updated": {
+   "tw": "更新：",
+   "cn": "更新：",
+   "en": "Updated: ",
+   "ja": "更新：",
+   "ko": "업데이트: ",
+   "ru": "Обновлено: "
+  },
+  "hist": {
+   "tw": "歷史回顧",
+   "cn": "历史回顾",
+   "en": "Past Updates",
+   "ja": "過去の更新",
+   "ko": "지난 업데이트",
+   "ru": "Архив"
+  },
+  "lead1": {
+   "tw": "以下整理近兩週的主要更新內容。",
+   "cn": "以下整理近两周的主要更新内容。",
+   "en": "Here are the main updates from the past two weeks.",
+   "ja": "ここ2週間の主な更新内容をまとめました。",
+   "ko": "최근 2주간의 주요 업데이트 내용을 정리했습니다.",
+   "ru": "Ниже — основные изменения за последние две недели."
+  },
+  "note": {
+   "tw": "以上內容為開發中版本，正式版本可能有所調整。",
+   "cn": "以上内容为开发中版本，正式版本可能有所调整。",
+   "en": "The content above is from a version in development and may change in the final release.",
+   "ja": "上記は開発中の内容であり、製品版では変更される場合があります。",
+   "ko": "위 내용은 개발 중인 버전으로, 정식 버전에서 변경될 수 있습니다.",
+   "ru": "Приведённое выше относится к версии в разработке и может измениться в финальной версии."
+  },
+  "dl_img": {
+   "tw": "下載圖片",
+   "cn": "下载图片",
+   "en": "Download image",
+   "ja": "画像をダウンロード",
+   "ko": "이미지 다운로드",
+   "ru": "Скачать изображение"
+  },
+  "dl_vid": {
+   "tw": "下載影片",
+   "cn": "下载视频",
+   "en": "Download video",
+   "ja": "動画をダウンロード",
+   "ko": "동영상 다운로드",
+   "ru": "Скачать видео"
+  },
+  "totop": {
+   "tw": "回到頂端",
+   "cn": "回到顶部",
+   "en": "Back to top",
+   "ja": "トップへ戻る",
+   "ko": "맨 위로",
+   "ru": "Наверх"
+  },
+  "back_latest": {
+   "tw": "‹ 回到最新一期",
+   "cn": "‹ 回到最新一期",
+   "en": "‹ Back to latest",
+   "ja": "‹ 最新号へ戻る",
+   "ko": "‹ 최신 호로 돌아가기",
+   "ru": "‹ К последнему выпуску"
+  },
+  "latest": {
+   "tw": "最新",
+   "cn": "最新",
+   "en": "Latest",
+   "ja": "最新",
+   "ko": "최신",
+   "ru": "Новое"
+  },
+  "brand": {
+   "tw": "GLOWSTICK PIRATES",
+   "cn": "GLOWSTICK PIRATES",
+   "en": "GLOWSTICK PIRATES",
+   "ja": "GLOWSTICK PIRATES",
+   "ko": "GLOWSTICK PIRATES",
+   "ru": "GLOWSTICK PIRATES"
+  },
+  "hero_en": {
+   "tw": "DEVELOPMENT UPDATE",
+   "cn": "DEVELOPMENT UPDATE",
+   "en": "DEVELOPMENT UPDATE",
+   "ja": "DEVELOPMENT UPDATE",
+   "ko": "DEVELOPMENT UPDATE",
+   "ru": "DEVELOPMENT UPDATE"
+  },
+  "footer": {
+   "tw": "© WorkNite Games. All Rights Reserved.",
+   "cn": "© WorkNite Games. All Rights Reserved.",
+   "en": "© WorkNite Games. All Rights Reserved.",
+   "ja": "© WorkNite Games. All Rights Reserved.",
+   "ko": "© WorkNite Games. All Rights Reserved.",
+   "ru": "© WorkNite Games. All Rights Reserved."
+  },
+  "sec_battle": {
+   "tw": "戰鬥系統",
+   "cn": "战斗系统",
+   "en": "Combat",
+   "ja": "バトルシステム",
+   "ko": "전투 시스템",
+   "ru": "Бой"
+  },
+  "sec_info": {
+   "tw": "資訊提示",
+   "cn": "信息提示",
+   "en": "Information Display",
+   "ja": "情報表示",
+   "ko": "정보 표시",
+   "ru": "Подсказки"
+  },
+  "sec_qol": {
+   "tw": "便利性調整",
+   "cn": "便利性调整",
+   "en": "Quality of Life",
+   "ja": "利便性の向上",
+   "ko": "편의성 개선",
+   "ru": "Удобство"
+  },
+  "skills_h": {
+   "tw": "新增大量技能",
+   "cn": "新增大量技能",
+   "en": "Many New Skills",
+   "ja": "スキルを多数追加",
+   "ko": "다수의 스킬 추가",
+   "ru": "Много новых навыков"
+  },
+  "skills_p": {
+   "tw": "新增多個技能並配給角色與敵人，各自有新的特效與音效。部分狀態會把技能換成更強的版本，也新增了能消除對手正面狀態的技能。",
+   "cn": "新增多个技能并配给角色与敌人，各自有新的特效与音效。部分状态会把技能换成更强的版本，也新增了能消除对手正面状态的技能。",
+   "en": "Many new skills have been added for both characters and enemies, each with new effects and sound. Some status effects now upgrade a skill into a stronger version, and there are new skills that remove an opponent's positive status effects.",
+   "ja": "新しいスキルを多数追加し、キャラクターと敵に割り振りました。それぞれ新しいエフェクトと効果音があります。一部の状態ではスキルが強化版に変わるほか、相手の有利な状態を消すスキルも追加しました。",
+   "ko": "새로운 스킬을 다수 추가해 캐릭터와 적에게 배치했으며, 각각 새로운 이펙트와 효과음이 있습니다. 일부 상태는 스킬을 더 강한 버전으로 바꾸며, 상대의 긍정적 상태를 제거하는 스킬도 추가되었습니다.",
+   "ru": "Добавлено много новых навыков для персонажей и врагов, у каждого свои эффекты и звуки. Некоторые эффекты теперь превращают навык в усиленную версию, а также появились навыки, снимающие с противника положительные эффекты."
+  },
+  "cap_h": {
+   "tw": "捕捉與召喚調整",
+   "cn": "捕捉与召唤调整",
+   "en": "Capture and Summon Adjustments",
+   "ja": "捕獲と召喚の調整",
+   "ko": "포획과 소환 조정",
+   "ru": "Изменения поимки и призыва"
+  },
+  "cap_p": {
+   "tw": "捕捉時的時間條拉長，反應時間更充裕。戰鬥中召喚的俘虜等級依稀有度提高。",
+   "cn": "捕捉时的时间条拉长，反应时间更充裕。战斗中召唤的俘虏等级依稀有度提高。",
+   "en": "The capture timer bar is now longer, giving you more time to react. Captives summoned in battle now have higher levels based on their rarity.",
+   "ja": "捕獲時のタイムバーが長くなり、反応する時間に余裕ができました。戦闘中に召喚する捕虜のレベルが、レア度に応じて上がりました。",
+   "ko": "포획 시 시간 막대가 길어져 반응할 시간이 넉넉해졌습니다. 전투 중 소환하는 포로의 레벨이 희귀도에 따라 높아졌습니다.",
+   "ru": "Шкала времени при поимке стала длиннее, так что на реакцию больше времени. Уровень пленников, призванных в бою, теперь выше в зависимости от редкости."
+  },
+  "exp_h": {
+   "tw": "經驗值可以連續升級",
+   "cn": "经验值可以连续升级",
+   "en": "EXP Now Carries Over Between Levels",
+   "ja": "経験値で連続レベルアップ",
+   "ko": "경험치로 연속 레벨업",
+   "ru": "Опыт переносится между уровнями"
+  },
+  "exp_p": {
+   "tw": "戰鬥結算時，多出來的經驗值會保留，一次可以連升好幾級。",
+   "cn": "战斗结算时，多出来的经验值会保留，一次可以连升好几级。",
+   "en": "Excess EXP is now kept after battle, so you can gain several levels at once.",
+   "ja": "戦闘終了時に余った経験値が持ち越されるようになり、一度に複数レベル上がることがあります。",
+   "ko": "전투 정산 시 남은 경험치가 유지되어 한 번에 여러 레벨이 오를 수 있습니다.",
+   "ru": "Лишний опыт после боя теперь сохраняется, так что можно получить сразу несколько уровней."
+  },
+  "tip_h": {
+   "tw": "說明框更完整",
+   "cn": "说明框更完整",
+   "en": "More Detailed Tooltips",
+   "ja": "説明ウィンドウを充実",
+   "ko": "설명 창 보완",
+   "ru": "Более подробные подсказки"
+  },
+  "tip_p": {
+   "tw": "說明裡提到的狀態會一層層展開；技能說明裡的狀態數值，會依施放者當下的能力計算。",
+   "cn": "说明里提到的状态会一层层展开；技能说明里的状态数值，会依施放者当下的能力计算。",
+   "en": "Status effects mentioned in a description now expand layer by layer, and status values in skill descriptions are calculated from the caster's current stats.",
+   "ja": "説明に出てくる状態が段階的に展開されるようになり、スキル説明内の状態の数値は使用者の現在の能力から計算されます。",
+   "ko": "설명에 나오는 상태가 단계별로 펼쳐지며, 스킬 설명 속 상태 수치는 시전자의 현재 능력치로 계산됩니다.",
+   "ru": "Эффекты, упомянутые в описании, теперь раскрываются по уровням, а значения эффектов в описаниях навыков рассчитываются по текущим характеристикам заклинателя."
+  },
+  "stage_h": {
+   "tw": "選關畫面調整",
+   "cn": "选关画面调整",
+   "en": "Stage Select Adjustments",
+   "ja": "ステージ選択画面の調整",
+   "ko": "스테이지 선택 화면 조정",
+   "ru": "Изменения выбора этапа"
+  },
+  "stage_p": {
+   "tw": "限制出戰人數的關卡，建議等級的顏色提示改依實際人數判斷。首次通關後回到選關畫面，會自動跳到新解鎖的關卡。",
+   "cn": "限制出战人数的关卡，建议等级的颜色提示改依实际人数判断。首次通关后回到选关画面，会自动跳到新解锁的关卡。",
+   "en": "For stages with a party size limit, the recommended level color now reflects the actual number of members. After clearing a stage for the first time, the stage select screen jumps to the newly unlocked stage.",
+   "ja": "出撃人数が制限されたステージでは、推奨レベルの色表示が実際の人数をもとに判定されるようになりました。初回クリア後にステージ選択に戻ると、新しく解放されたステージに自動で移動します。",
+   "ko": "출전 인원이 제한된 스테이지에서는 권장 레벨 색 표시가 실제 인원 기준으로 판정됩니다. 처음 클리어한 뒤 스테이지 선택으로 돌아오면 새로 해금된 스테이지로 자동 이동합니다.",
+   "ru": "На этапах с ограничением численности отряда цвет рекомендуемого уровня теперь учитывает реальное число участников. После первого прохождения экран выбора этапа сразу переходит к новому открытому этапу."
+  },
+  "tut_h": {
+   "tw": "新手教學改版",
+   "cn": "新手教学改版",
+   "en": "Reworked Tutorial",
+   "ja": "チュートリアルを刷新",
+   "ko": "튜토리얼 개편",
+   "ru": "Обновлённое обучение"
+  },
+  "tut_p": {
+   "tw": "新手教學改為一步步指出要點的按鈕，涵蓋選技能、捕捉、編隊、裝備與出擊；也可以隨時跳過。",
+   "cn": "新手教学改为一步步指出要点的按钮，涵盖选技能、捕捉、编队、装备与出击；也可以随时跳过。",
+   "en": "The tutorial now points out each button step by step, covering skill selection, capturing, team setup, equipment and sorties. It can be skipped at any time.",
+   "ja": "チュートリアルが押すべきボタンを一つずつ示す形式になり、スキル選択・捕獲・編成・装備・出撃を案内します。いつでもスキップできます。",
+   "ko": "튜토리얼이 눌러야 할 버튼을 하나씩 짚어 주는 방식으로 바뀌어, 스킬 선택·포획·편성·장비·출격을 안내합니다. 언제든 건너뛸 수 있습니다.",
+   "ru": "Обучение теперь шаг за шагом указывает, какую кнопку нажать: выбор навыков, поимка, состав отряда, снаряжение и вылазки. Его можно пропустить в любой момент."
+  },
+  "pad_h": {
+   "tw": "支援手把",
+   "cn": "支持手柄",
+   "en": "Controller Support",
+   "ja": "コントローラーに対応",
+   "ko": "게임패드 지원",
+   "ru": "Поддержка геймпада"
+  },
+  "pad_p": {
+   "tw": "可以用手把遊玩，以游標操作畫面，常用畫面也能直接跳到按鈕上。",
+   "cn": "可以用手柄游玩，以光标操作画面，常用画面也能直接跳到按钮上。",
+   "en": "The game can now be played with a controller, using an on-screen cursor that can also jump directly to buttons on common screens.",
+   "ja": "コントローラーで遊べるようになりました。画面上のカーソルで操作し、よく使う画面ではボタンへ直接移動できます。",
+   "ko": "게임패드로 플레이할 수 있습니다. 화면 커서로 조작하며, 자주 쓰는 화면에서는 버튼으로 바로 이동할 수 있습니다.",
+   "ru": "Теперь можно играть на геймпаде: управление идёт экранным курсором, который на часто используемых экранах может сразу переходить к кнопкам."
+  },
+  "ach_h": {
+   "tw": "回想之境新增成就頁",
+   "cn": "回想之境新增成就页",
+   "en": "Achievements in the Realm of Memories",
+   "ja": "回想の間に実績ページを追加",
+   "ko": "회상의 경계에 업적 페이지 추가",
+   "ru": "Достижения в «Мире воспоминаний»"
+  },
+  "ach_p": {
+   "tw": "回想之境新增「成就」頁，可以查看已達成的成就。",
+   "cn": "回想之境新增「成就」页，可以查看已达成的成就。",
+   "en": "The Realm of Memories now has an Achievements page where you can view the achievements you have earned.",
+   "ja": "回想の間に「実績」ページを追加し、達成した実績を確認できるようになりました。",
+   "ko": "회상의 경계에 「업적」 페이지가 추가되어 달성한 업적을 확인할 수 있습니다.",
+   "ru": "В «Мире воспоминаний» появилась страница «Достижения», где можно посмотреть полученные достижения."
+  },
+  "fav_h": {
+   "tw": "船員排序新增最愛角色",
+   "cn": "船员排序新增最爱角色",
+   "en": "Favorites Sort for the Crew",
+   "ja": "船員の並べ替えにお気に入りを追加",
+   "ko": "선원 정렬에 즐겨찾기 추가",
+   "ru": "Сортировка команды по избранным"
+  },
+  "fav_p": {
+   "tw": "船員頁排序新增「最愛角色」，把設為最愛的角色排在最前面。",
+   "cn": "船员页排序新增「最爱角色」，把设为最爱的角色排在最前面。",
+   "en": "The crew screen has a new Favorites sort that places your favorite characters at the top.",
+   "ja": "船員画面の並べ替えに「お気に入り」を追加し、お気に入りにしたキャラクターを先頭に表示します。",
+   "ko": "선원 화면 정렬에 「즐겨찾기」가 추가되어 즐겨찾기한 캐릭터가 맨 앞에 표시됩니다.",
+   "ru": "На экране команды появилась сортировка «Избранные», которая ставит избранных персонажей в начало."
+  },
+  "bgm_h": {
+   "tw": "音樂更新",
+   "cn": "音乐更新",
+   "en": "Music Updates",
+   "ja": "音楽の更新",
+   "ko": "음악 업데이트",
+   "ru": "Обновление музыки"
+  },
+  "bgm_p": {
+   "tw": "新增一首頭目戰音樂，主題曲無歌詞版也換成新版本。",
+   "cn": "新增一首头目战音乐，主题曲无歌词版也换成新版本。",
+   "en": "A new boss battle track has been added, and the instrumental version of the theme song has been updated.",
+   "ja": "ボス戦の楽曲を1曲追加し、主題歌のインストゥルメンタル版も新しいバージョンに差し替えました。",
+   "ko": "보스전 음악 1곡이 추가되었고, 주제가의 반주 버전도 새 버전으로 교체되었습니다.",
+   "ru": "Добавлена новая музыка для битвы с боссом, а инструментальная версия главной темы обновлена."
+  },
+  "fix_h": {
+   "tw": "問題修正",
+   "cn": "问题修正",
+   "en": "Bug Fixes",
+   "ja": "不具合の修正",
+   "ko": "버그 수정",
+   "ru": "Исправления"
+  },
+  "fix_p": {
+   "tw": "修正部分電腦開啟正式版時卡住的問題；修正吸血效果的回復量；修正解鎖提示重複出現、捕獲繩被誤扣、自動戰鬥只會防禦等問題。",
+   "cn": "修正部分电脑开启正式版时卡住的问题；修正吸血效果的回复量；修正解锁提示重复出现、捕获绳被误扣、自动战斗只会防御等问题。",
+   "en": "Fixed the full version freezing on startup on some PCs; fixed the amount healed by life-steal effects; fixed unlock notices appearing twice, capture ropes being consumed by mistake, and auto battle only defending.",
+   "ja": "一部のPCで製品版の起動時に止まる問題を修正しました。吸血効果の回復量を修正しました。解放通知が重複して出る、捕獲ロープが誤って消費される、オートバトルが防御しかしない、などの問題を修正しました。",
+   "ko": "일부 PC에서 정식판 실행 시 멈추는 문제를 수정했습니다. 흡혈 효과의 회복량을 수정했습니다. 해금 알림이 중복으로 뜨는 문제, 포획 밧줄이 잘못 소모되는 문제, 자동 전투가 방어만 하는 문제 등을 수정했습니다.",
+   "ru": "Исправлено зависание полной версии при запуске на некоторых ПК; исправлен объём лечения от вампиризма; исправлены повторные уведомления о разблокировке, ошибочный расход верёвок для поимки и автобой, который только защищался."
+  }
+ }
+}
